@@ -518,10 +518,14 @@ function Footer() {
           <span className="ml-[2px]">pure</span>
         </div>
         
-        <div className="flex justify-center gap-6 mb-8 mt-2">
+        <div className="flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-6 mb-8 mt-2">
           <div className="flex items-center gap-2 text-brand-light/80 text-sm bg-brand-light/5 px-4 py-2 rounded-full border border-brand-accent/20 hover:border-brand-accent/50 transition-colors">
             <Phone className="w-4 h-4 text-brand-accent" />
             <span>Customer Care: <a href="tel:7710354262" className="font-semibold text-brand-light hover:text-brand-accent transition-colors">7710354262</a></span>
+          </div>
+          <div className="flex items-center gap-2 text-brand-light/80 text-sm bg-brand-light/5 px-4 py-2 rounded-full border border-brand-accent/20 hover:border-brand-accent/50 transition-colors">
+            <Mail className="w-4 h-4 text-brand-accent" />
+            <span>Email: <a href="mailto:epureherbal@gmail.com" className="font-semibold text-brand-light hover:text-brand-accent transition-colors">epureherbal@gmail.com</a></span>
           </div>
         </div>
         
@@ -535,7 +539,7 @@ function Footer() {
           <a href="#" className="w-10 h-10 rounded-full glass-card flex items-center justify-center hover:bg-brand-accent hover:text-brand-dark hover:scale-110 transition-all">
             <Twitter className="w-5 h-5" />
           </a>
-          <a href="#" className="w-10 h-10 rounded-full glass-card flex items-center justify-center hover:bg-brand-accent hover:text-brand-dark hover:scale-110 transition-all">
+          <a href="mailto:epureherbal@gmail.com" className="w-10 h-10 rounded-full glass-card flex items-center justify-center hover:bg-brand-accent hover:text-brand-dark hover:scale-110 transition-all">
             <Mail className="w-5 h-5" />
           </a>
         </div>
